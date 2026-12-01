@@ -1,0 +1,31 @@
+
+# Program: String Operations
+# String operations are used to manipulate, access, and modify string data in Python.
+
+
+# Creating a string
+text = "Python Programming"
+
+# Displaying the original string
+print("Original String:", text)
+
+# Converting to uppercase
+print("Uppercase:", text.upper())
+
+# Converting to lowercase
+print("Lowercase:", text.lower())
+
+# Finding the length of the string
+print("Length:", len(text))
+
+# Replacing a word
+print("Replace:", text.replace("Python", "Java"))
+
+# Checking if a word exists
+print("Contains Python:", "Python" in text)
+
+# Accessing characters using indexing
+print("First Character:", text[0])
+
+# Accessing a part of the string
+print("Slicing:", text[0:6])
