@@ -14,18 +14,14 @@ PYTHON-BASIC-CODES/
 │   ├── VARIABLES-AND-DATATYPES.py
 │   ├── OPERATORS.py
 │   ├── TYPE-CASTING.py
-│   └── USER-INPUT.py
+│   ├── USER-INPUT.py
+│   └── STRING-OPERATIONS.py
 │
 ├── CONDITIONAL-STATEMENTS/
-│
 ├── LOOPS/
-│
 ├── DATA-STRUCTURES/
-│
 ├── FUNCTIONS/
-│
 ├── OOP/
-│
 └── FILE-HANDLING/
 ```
 
